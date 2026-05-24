@@ -1,0 +1,11 @@
+# WorldGuard region IDs that pay coins when a player right-clicks while inside them.
+default-cooldown-ticks: 4
+
+regions:
+  example-region:
+    coins: 5.0
+    cooldown-ticks: 4
+
+messages:
+  currency-unavailable: "&cCurrency is unavailable right now."
+  set-region: "&aSet &e{region}&a to pay &e{amount} coins&a every &e{ticks} ticks&a."

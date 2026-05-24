@@ -1,0 +1,21 @@
+name: TerraTierCore
+version: 1.0.0
+main: com.terratier.core.TerraTierCorePlugin
+api-version: '1.21'
+author: TerraTier
+depend:
+  - WorldGuard
+softdepend:
+  - TerraTierCurrency
+commands:
+  ttcore:
+    description: Manage TerraTierCore.
+    usage: /ttcore set <region> <amount>
+    permission: terratier.core.admin
+permissions:
+  terratier.core.admin:
+    description: Allows admins to manage TerraTierCore.
+    default: op
+  terratier.core.regionrewards:
+    description: Allows players to earn configured right-click region rewards.
+    default: true
